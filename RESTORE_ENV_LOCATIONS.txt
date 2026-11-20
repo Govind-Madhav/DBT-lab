@@ -1,8 +1,11 @@
 ﻿Repository: DBT-lab
 Source folder: E:\My projects\DBT lab
-Date: 2026-11-20 21:16:38
+Date: 2026-11-20 21:37:25
 
 Environment and credential files (restore to this exact repository-relative path):
 
+- .venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem
+- lab test 2/.venv/Lib/site-packages/certifi/cacert.pem
+- lab test 2/.venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem
 
-Each path is relative to this repository root. Do not rename it unless an application's setup instructions require a copy.
+Each path is relative to this repository root.
