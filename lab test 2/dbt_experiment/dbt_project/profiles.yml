@@ -1,0 +1,11 @@
+lab_db_profile:
+  outputs:
+    dev:
+      type: mysql
+      host: "{{ env_var('DB_HOST', 'localhost') }}"
+      user: "{{ env_var('DB_USER', 'root') }}"
+      password: "{{ env_var('DB_PASSWORD', 'Shiv@23Tiger!Moon') }}"
+      port: 3306
+      dbname: "{{ env_var('DB_NAME', 'lab_db') }}"
+      schema: lab_db
+  target: dev
